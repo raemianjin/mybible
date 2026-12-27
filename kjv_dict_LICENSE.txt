@@ -1,0 +1,7 @@
+한영Bible KJV 단어 사전 (kjv_dict.tsv)
+
+- 영어 뜻·품사·예문: English Wiktionary (kaikki.org 추출) — CC BY-SA 4.0
+- 한국어 뜻: wiktionary-en-ko (github.com/kongchu2/wiktionary-en-ko, LLM 번역) — CC BY-SA 4.0
+- 발음: CMU Pronouncing Dictionary (BSD 계열 자유 라이선스)
+- KJV 옛말 보충 1,100여 개 · 성경 용법 감수표 · 인명/지명 한글 대응: 한영Bible 자체 작성 (위와 같은 CC BY-SA 4.0로 공유)
+이 파일을 고쳐 다시 배포할 때도 CC BY-SA 4.0을 따라야 합니다.
